@@ -79,3 +79,7 @@ More: [FAQ](docs/faq.md) and [features](docs/features.md).
 Documentation and images in this repository are copyright (c) J.E. Horizon LLC. See [LICENSE](LICENSE). The Pool Forge application is proprietary and is not distributed here.
 
 <sub>NVIDIA, GeForce and RTX are trademarks of NVIDIA Corporation. Pool Forge is not affiliated with, sponsored by or endorsed by NVIDIA, AMD or Intel. Microsoft and Windows are trademarks of the Microsoft group of companies. AI output can be incorrect and should be checked. Not for critical uses such as medical, navigation, vehicle or life-support.</sub>
+
+---
+
+**More from JE Horizon:** [jehorizon.com](https://jehorizon.com) · [Hugging Face (`tjarvis91`)](https://huggingface.co/tjarvis91)
