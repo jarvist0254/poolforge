@@ -15,6 +15,8 @@
 **Product page:** [jehorizon.com/poolforge](https://jehorizon.com/poolforge/?utm_source=github&utm_medium=referral&utm_campaign=poolforge)  
 **Company site:** [jehorizon.com](https://jehorizon.com/?utm_source=github&utm_medium=referral&utm_campaign=poolforge)
 
+**Community:** [Join the JE Horizon Discord][je-horizon-discord] for questions, benchmarks, and early access.
+
 ![Pool Forge pooling a 32B model across two graphics cards](screenshots/01-hero-32b-pooled.png)
 
 ## Status
@@ -99,3 +101,7 @@ Credit applies to this public product documentation. See the repository license 
   url = {https://github.com/jarvist0254/poolforge}
 }
 ```
+
+Questions or feedback? [Join the JE Horizon Discord][je-horizon-discord].
+
+[je-horizon-discord]: https://discord.gg/PtuHZDv5ju
