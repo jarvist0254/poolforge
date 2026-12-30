@@ -1,3 +1,13 @@
+<!-- jeh-hero -->
+# 🔥 Pool Forge — Technical Capabilities & Multi-GPU Architecture
+
+[![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-9PD4M5KH2TQC-0078D4?style=flat-square&logo=windows)](https://apps.microsoft.com/detail/9PD4M5KH2TQC)
+[![How-To Guide](https://img.shields.io/badge/Guide-How_to_Pool_GPUs-10b981?style=flat-square)](https://jehorizon.com/help/poolforge/how-to-use/?utm_source=github&utm_medium=referral&utm_campaign=poolforge)
+![Patent Pending](https://img.shields.io/badge/Status-Patent_Pending_%7C_Proprietary-f59e0b?style=flat-square)
+
+---
+<!-- /jeh-hero -->
+
 # Pool Forge 1.0 features
 
 Pool Forge runs on Windows 11 with NVIDIA graphics. Coming soon to the Microsoft Store (currently in certification). Details and status: [jehorizon.com/poolforge](https://jehorizon.com/poolforge/?utm_source=github&utm_medium=referral&utm_campaign=poolforge)
