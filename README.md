@@ -1,3 +1,46 @@
+<!-- jeh-hero -->
+<div align="center">
+
+# 🔥 Pool Forge — Pool VRAM Across Multiple NVIDIA GPUs for Local LLMs on Windows 11
+
+**Run 32B+ `GGUF` & Hugging Face `Safetensors` Models Across Mixed / Uneven NVIDIA Graphics Cards in One PC — No NVLink Required · PCIe x1 Riser Ready**
+
+[![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Pool_Forge_(9PD4M5KH2TQC)-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://apps.microsoft.com/detail/9PD4M5KH2TQC)
+[![Product Page](https://img.shields.io/badge/Official_Site-jehorizon.com%2Fpoolforge-0ea5e9?style=for-the-badge)](https://jehorizon.com/poolforge/?utm_source=github&utm_medium=referral&utm_campaign=poolforge)
+[![Patent Pending](https://img.shields.io/badge/IP-Patent_Pending_(GPU_Workload_Allocation)-f59e0b?style=for-the-badge)](https://jehorizon.com/poolforge/?utm_source=github&utm_medium=referral&utm_campaign=poolforge)
+[![License](https://img.shields.io/badge/Software-Proprietary_(30--Day_Free_Trial)-0f172a?style=for-the-badge)](#notice)
+[![Discord](https://img.shields.io/badge/Discord-Benchmarks_%26_Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/PtuHZDv5ju)
+
+[**Product Overview**](https://jehorizon.com/poolforge/?utm_source=github&utm_medium=referral&utm_campaign=poolforge) · [**Microsoft Store (`9PD4M5KH2TQC`)**](https://apps.microsoft.com/detail/9PD4M5KH2TQC) · [**Hardware Requirements**](https://jehorizon.com/poolforge/#requirements) · [**Illustrated Setup Guide**](https://jehorizon.com/help/poolforge/how-to-use/?utm_source=github&utm_medium=referral&utm_campaign=poolforge) · [**FAQ**](docs/faq.md) · [**Features**](docs/features.md)
+
+</div>
+
+> [!IMPORTANT]
+> **Proprietary Software · Patent Pending:** Pool Forge is commercial, **patent-pending** software by **JE Horizon LLC** (not open source). This public repository provides technical documentation, verified multi-GPU VRAM split measurements, hardware compatibility notes,screenshots, and issue tracking for builders searching for **how to combine or pool GPU memory across multiple NVIDIA cards for local AI on Windows 11**.
+
+### Why Builders Use Pool Forge to Combine Multi-GPU VRAM
+
+| Common Local-LLM Bottleneck | How Pool Forge Solves It on Windows 11 |
+|---|---|
+| **"My 32B model (`~19.3 GB`) won't fit on my 16 GB GPU"** | Splits model layers across two or more NVIDIA GPUs in proportion to free VRAM (e.g., **RTX 5070 Ti 16 GB + RTX 5050 8 GB = 24 GB pool** running `Qwen3-32B Q4_K_M` 45/19 layers offline). |
+| **"My cards are different generations / uneven VRAM / no NVLink"** | Supports mixed NVIDIA pairings (GTX 10-series through RTX 50-series) passing activations cleanly through host system memory — **no NVLink or SLI bridge needed**. |
+| **"My second GPU is on a narrow PCIe x1 slot or riser"** | Works over narrow PCIe links (including **PCIe 3.0 x1 risers**) and includes a built-in **PCIe Slot Speed Checker**. *(Keep models on 1 card when they fit for max tok/s; pool cards to unlock larger models & longer context!)* |
+| **"Windows desktop / Chrome / Discord eats VRAM on my primary GPU"** | **Game Mode Offload** moves selected desktop apps to your secondary GPU via Windows graphics preferences with **one-click Undo**. |
+| **"I want a local desktop UI without cloud telemetry or CLI flags"** | Runs an offline `127.0.0.1` local service, converts Hugging Face `.safetensors` to `.gguf` once with caching, checks exact VRAM fit *before* loading, and unloads cleanly on Quit. |
+
+```mermaid
+flowchart LR
+    MODEL["Local .GGUF or HF .Safetensors"] --> FIT["1. Pre-Load VRAM Fit & Context Check"]
+    FIT --> SPLIT["2. Proportional Layer Split Across GPUs"]
+    SPLIT --> GPU0["Primary NVIDIA GPU (e.g. 16 GB)"]
+    SPLIT --> GPU1["Secondary NVIDIA GPU (e.g. 8 GB / PCIe Riser)"]
+    GPU0 <-->|"System-Memory Activation Bridge"| GPU1
+    GPU0 --> LOCAL["3. Offline 127.0.0.1 Chat & Permissioned PC Tools"]
+```
+
+---
+<!-- /jeh-hero -->
+
 <p align="center">
   <img src="assets/pool-forge-icon.png" width="140" alt="Pool Forge icon">
 </p>
@@ -105,3 +148,20 @@ Credit applies to this public product documentation. See the repository license 
 Questions or feedback? [Join the JE Horizon Discord][je-horizon-discord].
 
 [je-horizon-discord]: https://discord.gg/PtuHZDv5ju
+
+
+<!-- jeh-ecosystem-nav -->
+---
+
+<div align="center">
+
+### 🧭 Explore the JE Horizon Ecosystem
+
+| 🖥️ Multi-GPU & OS | 🪟 Microsoft Store Apps | 🔬 Local-AI Research & Models |
+|---|---|---|
+| [**Pool Forge** (Multi-GPU VRAM Pooling)](https://github.com/jarvist0254/poolforge) | [**Qovaryx** (`9PM4GV91FGFC`)](https://apps.microsoft.com/detail/9PM4GV91FGFC) · [**PyRe GPU**](https://github.com/jarvist0254/pyre-gpu) | [**JE Horizon Research Hub**](https://github.com/jarvist0254/research) |
+| [**Herizon Linux** (Debian 13 + Offline AI)](https://github.com/jarvist0254/herizon-linux) | [**OmniHorizon CRM**](https://github.com/jarvist0254/omnihorizon-crm) · [**ContractorDesk**](https://github.com/jarvist0254/contractordesk) | [**Hugging Face (`tjarvis91`)**](https://huggingface.co/tjarvis91) |
+| [**The Harness & J-Link** (4-Bay GPU Fabric)](https://github.com/jarvist0254/the-harness) | [**FilePerch**](https://github.com/jarvist0254/fileperch) · [**CutoverCheck**](https://github.com/jarvist0254/cutovercheck) · [**RevLatch**](https://github.com/jarvist0254/revlatch) · [**ScopeStamp**](https://github.com/jarvist0254/scopestamp) · [**Wittlet**](https://github.com/jarvist0254/wittlet) | [**Qovaryx Archive (`Qovaryx`)**](https://huggingface.co/Qovaryx) · [**Portfolio**](https://jarvist0254.github.io) |
+
+</div>
+<!-- /jeh-ecosystem-nav -->
