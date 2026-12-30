@@ -1,11 +1,12 @@
 <!-- jeh-hero -->
 # 🔥 Pool Forge — Frequently Asked Questions (Multi-GPU VRAM Pooling on Windows 11)
 
-[![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-9PD4M5KH2TQC-0078D4?style=flat-square&logo=windows)](https://apps.microsoft.com/detail/9PD4M5KH2TQC)
+[![Open in Microsoft Store](https://img.shields.io/badge/🪟_Open_in_Microsoft_Store-Launch_Store_App-0078D4?style=flat-square&logo=windows)](https://apps.microsoft.com/detail/9PD4M5KH2TQC?launch=true&mode=full)
+[![Direct Store Installer](https://img.shields.io/badge/Get_from_Microsoft-Direct_Installer-005A9E?style=flat-square&logo=microsoft)](https://get.microsoft.com/installer/download/9PD4M5KH2TQC)
 [![Product Page](https://img.shields.io/badge/JE_Horizon-jehorizon.com%2Fpoolforge-0ea5e9?style=flat-square)](https://jehorizon.com/poolforge/?utm_source=github&utm_medium=referral&utm_campaign=poolforge)
 ![Patent Pending](https://img.shields.io/badge/IP-Patent_Pending_(Proprietary)-f59e0b?style=flat-square)
 
-> **Quick summary for builders:** Pool Forge (patent pending for GPU workload allocation) divides a local `.gguf` or converted Hugging Face `.safetensors` language model across multiple NVIDIA GPUs in proportion to free VRAM — without NVLink and even across PCIe x1 risers — while running completely offline on `127.0.0.1`. Each card still enforces its own physical memory ceiling.
+> **Quick summary for builders:** Pool Forge (patent pending for GPU workload allocation) divides a local `.gguf` or converted Hugging Face `.safetensors` language model across multiple NVIDIA GPUs in proportion to free VRAM — without NVLink and even across PCIe x1 risers — while running completely offline on `127.0.0.1`. Each card still enforces its own physical memory ceiling. **[🪟 Open in Microsoft Store App](https://apps.microsoft.com/detail/9PD4M5KH2TQC?launch=true&mode=full)**
 
 ---
 <!-- /jeh-hero -->
