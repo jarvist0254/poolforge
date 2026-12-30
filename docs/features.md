@@ -1,7 +1,8 @@
 <!-- jeh-hero -->
 # 🔥 Pool Forge — Technical Capabilities & Multi-GPU Architecture
 
-[![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-9PD4M5KH2TQC-0078D4?style=flat-square&logo=windows)](https://apps.microsoft.com/detail/9PD4M5KH2TQC)
+[![Open in Microsoft Store](https://img.shields.io/badge/🪟_Open_in_Microsoft_Store-Launch_Store_App-0078D4?style=flat-square&logo=windows)](https://apps.microsoft.com/detail/9PD4M5KH2TQC?launch=true&mode=full)
+[![Direct Store Installer](https://img.shields.io/badge/Get_from_Microsoft-Direct_Installer-005A9E?style=flat-square&logo=microsoft)](https://get.microsoft.com/installer/download/9PD4M5KH2TQC)
 [![How-To Guide](https://img.shields.io/badge/Guide-How_to_Pool_GPUs-10b981?style=flat-square)](https://jehorizon.com/help/poolforge/how-to-use/?utm_source=github&utm_medium=referral&utm_campaign=poolforge)
 ![Patent Pending](https://img.shields.io/badge/Status-Patent_Pending_%7C_Proprietary-f59e0b?style=flat-square)
 
